@@ -79,11 +79,6 @@ Before starting, ensure you have:
 
 ### 1️⃣ Clone the Repository
 
-```bash
-git clone https://github.com/prismicio-community/course-fizzi-next.git
-cd course-fizzi-next
-```
-
 ### 2️⃣ Install Dependencies
 
 ```bash
